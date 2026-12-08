@@ -1,0 +1,136 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: #DCE1E7;
+}
+.header{
+    background-color: #18487B;
+    padding: 25px;
+    border-radius: 10px;
+    width: 55%;
+    height: 200px;
+    text-align: center;
+    margin: 0px auto;
+}
+.header h1{
+    color: white;
+}
+.header p , .contact-me p{
+    color: rgb(214, 194, 194);
+    margin-bottom: 30px;
+}
+.header a , .contact-me a{
+    color: white;
+    text-decoration: none;
+    margin: 10px 10px;
+    background-color: #2675c99a;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+.aboutme{
+    width: 55%;
+    height: 270px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+.aboutme h2 ,.myskils h3 , .experience h2{
+    color: darkblue;
+}
+.aboutme hr ,.myskils hr , .experience hr{
+    border: 0.2px solid darkblue;
+    margin-bottom: 20px;
+    margin-top: -10px;
+}
+.aboutme span{
+    color: darkblue;
+}
+.aboutme img{
+    float: left;
+    margin-right: 20px;
+    border-radius: 50%;
+}
+.aboutme .persondetails  p{
+    margin-bottom: 35px;
+} 
+.aboutme a{
+    color: white;
+    text-decoration: none;
+    background-color: #0273ecfd;
+    border-radius: 10px;
+    padding: 15px;
+}
+.myskils{
+    width: 55%;
+    height: 290px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.myskils .html-skill , .myskils .css-skill , .myskils .js-skill , .myskils .react-skill{
+    width: 24%;
+    float: left;
+    background-color: rgb(216, 216, 216);
+    padding: 10px;
+    border-radius: 10px;
+}
+.clear-fix{
+    clear: both;
+}
+.myskils .html-skill , .myskils .css-skill , .myskils .js-skill {
+    margin-right: 10px;
+}
+.experience{
+    width: 55%;
+    height: 500px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.experience .exp1 , .experience .exp2{
+    background-color: rgb(216, 216, 216);
+    padding: 8px; 
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.experience .image{
+    background-color: rgb(255, 250, 250);
+    float: left;
+    margin-right: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+}
+.contact-me{
+    width: 55%;
+    height: 200px;
+    margin: auto;
+    background-color: #18487B;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.contact-me h2{
+    color: white;
+}
+.footer{
+    text-align: center;
+    width: 55%;
+    height: 70px;
+    margin: auto;
+    background-color: #071A35;
+    padding: 15px;
+    border-radius: 10px;
+}
+.footer p{
+    color: white;
+}
+.footer span{
+    color: rgb(47, 47, 255);
+}
